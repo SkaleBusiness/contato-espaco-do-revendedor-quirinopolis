@@ -1,0 +1,6 @@
+{
+  "name": "Espaço do Revendedor Grupo Boticário — Quirinópolis GO",
+  "description": "Página oficial de links do Espaço do Revendedor Grupo Boticário de Quirinópolis – GO. Seja um revendedor, fale pelo WhatsApp ou trace sua rota.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
